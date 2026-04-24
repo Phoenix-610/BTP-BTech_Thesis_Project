@@ -1,0 +1,890 @@
+{
+  "row_inversion": {
+    "No Correction": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.436,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 96.92800000000001,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 96.14599999999999,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 94.80199999999999,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 93.40599999999999,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 89.414,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 84.64399999999999,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 82.51,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 76.862,
+        "recovery_rate": 1.0
+      }
+    },
+    "Threshold (5%)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 95.46000000000001,
+        "recovery_rate": 0.8666666666666666
+      },
+      "0.18": {
+        "accuracy": 88.066,
+        "recovery_rate": 0.39999999999999997
+      },
+      "0.2": {
+        "accuracy": 83.26599999999999,
+        "recovery_rate": 0.13333333333333333
+      },
+      "0.25": {
+        "accuracy": 76.862,
+        "recovery_rate": 0.0
+      }
+    },
+    "Rep-3": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "Rep-5 / XOR": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "BCH(127,64)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.436,
+        "recovery_rate": 0.7333333333333333
+      },
+      "0.18": {
+        "accuracy": 96.16199999999999,
+        "recovery_rate": 0.26666666666666666
+      },
+      "0.2": {
+        "accuracy": 95.77799999999999,
+        "recovery_rate": 0.26666666666666666
+      },
+      "0.25": {
+        "accuracy": 92.968,
+        "recovery_rate": 0.0
+      }
+    },
+    "Concatenated": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "2D Crossbar": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.41600000000001,
+        "recovery_rate": 0.13333333333333333
+      },
+      "0.05": {
+        "accuracy": 96.94200000000001,
+        "recovery_rate": 0.06666666666666667
+      },
+      "0.08": {
+        "accuracy": 96.14599999999999,
+        "recovery_rate": 0.0
+      },
+      "0.1": {
+        "accuracy": 94.80199999999999,
+        "recovery_rate": 0.0
+      },
+      "0.12": {
+        "accuracy": 93.40599999999999,
+        "recovery_rate": 0.0
+      },
+      "0.15": {
+        "accuracy": 89.414,
+        "recovery_rate": 0.0
+      },
+      "0.18": {
+        "accuracy": 84.64399999999999,
+        "recovery_rate": 0.0
+      },
+      "0.2": {
+        "accuracy": 82.51,
+        "recovery_rate": 0.0
+      },
+      "0.25": {
+        "accuracy": 76.862,
+        "recovery_rate": 0.0
+      }
+    }
+  },
+  "column_inversion": {
+    "No Correction": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.714,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 95.758,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 93.088,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 92.98800000000001,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 92.94399999999999,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 92.57999999999998,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 92.306,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 92.082,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 89.708,
+        "recovery_rate": 1.0
+      }
+    },
+    "Threshold (5%)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 96.00800000000001,
+        "recovery_rate": 0.9333333333333332
+      },
+      "0.08": {
+        "accuracy": 93.59,
+        "recovery_rate": 0.8666666666666666
+      },
+      "0.1": {
+        "accuracy": 93.59,
+        "recovery_rate": 0.8666666666666666
+      },
+      "0.12": {
+        "accuracy": 93.59,
+        "recovery_rate": 0.8666666666666666
+      },
+      "0.15": {
+        "accuracy": 93.32399999999998,
+        "recovery_rate": 0.6666666666666666
+      },
+      "0.18": {
+        "accuracy": 92.23600000000002,
+        "recovery_rate": 0.39999999999999997
+      },
+      "0.2": {
+        "accuracy": 92.0,
+        "recovery_rate": 0.39999999999999997
+      },
+      "0.25": {
+        "accuracy": 89.708,
+        "recovery_rate": 0.13333333333333333
+      }
+    },
+    "Rep-3": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "Rep-5 / XOR": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "BCH(127,64)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.792,
+        "recovery_rate": 0.8666666666666666
+      },
+      "0.15": {
+        "accuracy": 97.60799999999999,
+        "recovery_rate": 0.5333333333333333
+      },
+      "0.18": {
+        "accuracy": 97.506,
+        "recovery_rate": 0.4666666666666666
+      },
+      "0.2": {
+        "accuracy": 97.386,
+        "recovery_rate": 0.4666666666666666
+      },
+      "0.25": {
+        "accuracy": 96.986,
+        "recovery_rate": 0.3333333333333333
+      }
+    },
+    "Concatenated": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "2D Crossbar": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.716,
+        "recovery_rate": 0.39999999999999997
+      },
+      "0.05": {
+        "accuracy": 97.518,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.08": {
+        "accuracy": 97.27399999999999,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.1": {
+        "accuracy": 97.15,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.12": {
+        "accuracy": 97.11999999999999,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.15": {
+        "accuracy": 96.75200000000001,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.18": {
+        "accuracy": 96.474,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.2": {
+        "accuracy": 96.306,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.25": {
+        "accuracy": 95.796,
+        "recovery_rate": 0.3333333333333333
+      }
+    }
+  },
+  "swapping": {
+    "No Correction": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.78200000000001,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.76599999999999,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.668,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.642,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.512,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.35,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.29400000000001,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.19800000000001,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.142,
+        "recovery_rate": 1.0
+      }
+    },
+    "Threshold (5%)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.78999999999999,
+        "recovery_rate": 0.9333333333333332
+      },
+      "0.12": {
+        "accuracy": 97.622,
+        "recovery_rate": 0.7999999999999999
+      },
+      "0.15": {
+        "accuracy": 97.482,
+        "recovery_rate": 0.6666666666666666
+      },
+      "0.18": {
+        "accuracy": 97.408,
+        "recovery_rate": 0.5333333333333333
+      },
+      "0.2": {
+        "accuracy": 97.34200000000001,
+        "recovery_rate": 0.5333333333333333
+      },
+      "0.25": {
+        "accuracy": 97.18199999999999,
+        "recovery_rate": 0.4666666666666666
+      }
+    },
+    "Rep-3": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "Rep-5 / XOR": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "BCH(127,64)": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.72,
+        "recovery_rate": 0.7999999999999999
+      },
+      "0.18": {
+        "accuracy": 97.608,
+        "recovery_rate": 0.5333333333333333
+      },
+      "0.2": {
+        "accuracy": 97.58599999999998,
+        "recovery_rate": 0.5333333333333333
+      },
+      "0.25": {
+        "accuracy": 97.54599999999999,
+        "recovery_rate": 0.4
+      }
+    },
+    "Concatenated": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.05": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.08": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.1": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.12": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.15": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.18": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.2": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.25": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      }
+    },
+    "2D Crossbar": {
+      "0.0": {
+        "accuracy": 97.81,
+        "recovery_rate": 1.0
+      },
+      "0.02": {
+        "accuracy": 97.788,
+        "recovery_rate": 0.7999999999999999
+      },
+      "0.05": {
+        "accuracy": 97.77,
+        "recovery_rate": 0.4666666666666666
+      },
+      "0.08": {
+        "accuracy": 97.668,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.1": {
+        "accuracy": 97.642,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.12": {
+        "accuracy": 97.512,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.15": {
+        "accuracy": 97.35,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.18": {
+        "accuracy": 97.29400000000001,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.2": {
+        "accuracy": 97.19800000000001,
+        "recovery_rate": 0.3333333333333333
+      },
+      "0.25": {
+        "accuracy": 97.142,
+        "recovery_rate": 0.3333333333333333
+      }
+    }
+  }
+}
